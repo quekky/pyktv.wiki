@@ -1,12 +1,12 @@
 # Windows
 * Win7 and above
-* Install VC2010 and VC2015 redistributable package from [here](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads)
+* ~~Install VC2010 and VC2015 redistributable package from [here](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads)~~
 
 # Fedora 27
 * use repo RpmFusion 
 * dnf install mpv-libs youtube-dl
 * python3.6 or above
-* pip install those requirements in the README
+* pip -r requirements.txt
 * run from source
 
 # Ubuntu 17
