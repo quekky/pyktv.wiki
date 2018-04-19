@@ -14,4 +14,23 @@
 * to-do (have not release)
 
 
-_PS: if you have any problems in linux, then linux is not for you, just use windows. the errors are usually due to your lack of understanding how to use linux commands _
+
+
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+
+
+
+
+_PS: if you have any problems in linux, then linux is not for you, just use windows. the errors are usually due to your lack of understanding how to use linux commands_
