@@ -6,8 +6,9 @@
 * use repo RpmFusion 
 * dnf install mpv-libs youtube-dl
 * python3.6 or above
-* pip -r requirements.txt
+* pip install -r requirements.txt
 * run from source
+  * if you want to freeze the package, pip install cx_freeze==6.0b1, then run setup.py
 
 # Ubuntu 17
 * to-do (have not found any mpv binary that work)
