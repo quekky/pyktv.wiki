@@ -10,5 +10,8 @@
 * run from source
   * if you want to freeze the package, pip install cx_freeze==6.0b1, then run setup.py
 
-# Ubuntu 17
-* to-do (have not found any mpv binary that work)
+# Ubuntu 18
+* to-do (have not release)
+
+
+_PS: if you have any problems in linux, then linux is not for you, just use windows. the errors are usually due to your lack of understanding how to use linux commands _
