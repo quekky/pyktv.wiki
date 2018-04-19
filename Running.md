@@ -1,6 +1,10 @@
 # Windows
 * Win7 and above
-* ~~Install VC2010 and VC2015 redistributable package from [here](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads)~~
+<!-- * ~~Install VC2010 and VC2015 redistributable package from [here](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads)~~ 
+new setup.py includes the dll
+-->
+* Open firewall port 5000
+
 
 # Fedora 27
 * use repo RpmFusion 
