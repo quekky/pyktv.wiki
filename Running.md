@@ -1,5 +1,5 @@
 # Windows
-* Win7 and above
+* Win8 and above
 <!-- * ~~Install VC2010 and VC2015 redistributable package from [here](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads)~~ 
 new setup.py includes the dll
 -->
@@ -12,11 +12,12 @@ new setup.py includes the dll
 * python3.6 or above
 * pip install -r requirements.txt
 * run from source
-  * if you want to freeze the package, pip install cx_freeze==6.0b1, then run setup.py
+  * if you want to freeze the package, pip install cx_freeze, then run setup.py
 
 # Ubuntu 18
-* to-do (have not release)
-
+* apt install mpv
+* pip install -r requirements.txt
+* run from source
 
 
 
