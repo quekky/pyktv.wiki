@@ -15,7 +15,7 @@ new setup.py includes the dll
   * if you want to freeze the package, pip install cx_freeze, then run setup.py
 
 # Ubuntu 18
-* apt install mpv
+* apt install libmpv1
 * pip install -r requirements.txt
 * run from source
 
