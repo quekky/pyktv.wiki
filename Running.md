@@ -8,7 +8,7 @@ new setup.py includes the dll
 
 # Fedora 27
 * use repo RpmFusion 
-* dnf install mpv-libs youtube-dl
+* dnf install mpv-libs youtube-dl ffmpeg
 * python3.6 or above
 * pip install -r requirements.txt
 * run from source
