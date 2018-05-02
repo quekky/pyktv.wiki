@@ -6,7 +6,7 @@ new setup.py includes the dll
 * Open firewall port 5000
 
 
-# Fedora 27
+# Fedora 27/28
 * use repo RpmFusion 
 * dnf install mpv-libs youtube-dl ffmpeg
 * python3.6 or above
